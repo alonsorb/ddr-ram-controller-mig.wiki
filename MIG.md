@@ -3,4 +3,4 @@ Xilinx's Memory Interface Generator (MIG) is a tool that generates HDL and syste
 We provide [UCF](https://github.com/alonsorb/ddr-ram-controller-mig/ucf) files as well as pictures with instructions to configure the MIG on the supported boards.
 * [MIG Genesys 2](https://github.com/alonsorb/ddr-ram-controller-mig/wiki/MIG-Genesys-2)
 * [MIG Nexys Video](https://github.com/alonsorb/ddr-ram-controller-mig/wiki/MIG-Nexys-Video)
-* :construction:[MIG Nexys DDR]():construction:
+* :construction: [MIG Nexys DDR]() :construction:
