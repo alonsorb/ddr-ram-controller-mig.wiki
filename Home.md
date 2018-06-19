@@ -4,9 +4,23 @@ This repository presents a memory controller to be used alongside Xilinx Memory 
 
 An easy to use AXI protocol implementation is already provided by Xilinx's MIG. However as external memory is usually the bottleneck on high performance systems, the overhead added by the use of the AXI protocol might not be acceptable, thus a pure HDL implementation might be a good option to increase performance.
 
-#### Sections
+### Sections
 
 * [MIG](https://github.com/alonsorb/ddr-ram-controller-mig/wiki/MIG)
 * [Controller](https://github.com/alonsorb/ddr-ram-controller-mig/wiki/Controller)
 * [Usage](https://github.com/alonsorb/ddr-ram-controller-mig/wiki/Usage)
 * [Performance](https://github.com/alonsorb/ddr-ram-controller-mig/wiki/Performance)
+
+### Overview
+
+#### User Interface Signals
+
+<p align="center">
+<img src="./images/diagram-user.svg">
+</p>
+
+#### DDR SDRAM Physical Signals
+
+<p align="center">
+<img src="./images/diagram-ram.svg">
+</p>

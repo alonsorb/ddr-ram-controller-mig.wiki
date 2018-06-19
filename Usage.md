@@ -6,7 +6,23 @@
 
 ## Ports
 
-Ports can be separated into two groups, physical ports and user interface ports.
+Ports can be separated into two groups, user interface ports and physical ports.
+
+#### User Interface Ports
+
+|Signal Name|Direction|Board|Width|Description|
+|:---------:|:-------:|:---:|:----:|:---------:|
+|ui_clk         |Output|-|1|User interface clock|
+|ui_clk_sync_rst|Output|-|1|User interface reset|
+|wr_addr        |Input|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|26<br>25<br>25|Address to write|
+|wr_data        |Input|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|256<br>128<br>128|Data to write|
+|rd_addr        |Input|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|26<br>25<br>25|Address to read|
+|rd_data        |Output|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|256<br>128<br>128|Read data|
+|wr_en          |Input|-|1|Write enable|
+|rd_en          |Input|-|1|Read enable|
+|wr_busy        |Output|-|1|Busy write|
+|rd_busy        |Output|-|1|Busy read|
+|rd_data_valid  |Output|-|1|Read data valid|
 
 #### Physical Ports
 
@@ -29,29 +45,13 @@ Ports can be separated into two groups, physical ports and user interface ports.
 |ddr3_dq|Inout|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|32<br>16<br>16|DDR SDRAM PHY|
 |ddr3_dqs_n|Inout|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|4<br>2<br>2|DDR SDRAM PHY|
 |ddr3_dqs_p|Inout|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|4<br>2<br>2|DDR SDRAM PHY|
-|ddr3_cs_n|Output|-|1|DDR SDRAM PHY|
+|ddr3_cs_n|Output|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|1<br>NC<br>NC|DDR SDRAM PHY|
 |ddr3_dm|Output|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|4<br>2<br>2|DDR SDRAM PHY|
 |ddr3_odt|Output|-|1|DDR SDRAM PHY|
 
 __Note:__ Only single-ended or differential clock ports must be used depending on the `BOARD` parameter.
 
-__Note:__ All *ddr_* signals are directly connected to physical pins of the FPGA where the DDR SDRAM is located.
-
-#### User interface signals
-
-|Signal Name|Direction|Board|Width|Description|
-|:---------:|:-------:|:---:|:----:|:---------:|
-|ui_clk         |Output|-|1|User interface clock|
-|ui_clk_sync_rst|Output|-|1|User interface reset|
-|wr_addr        |Input|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|26<br>25<br>25|Address to write|
-|wr_data        |Input|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|256<br>128<br>128|Data to write|
-|rd_addr        |Input|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|26<br>25<br>25|Address to read|
-|rd_data        |Output|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|256<br>128<br>128|Read data|
-|wr_en          |Input|-|1|Write enable|
-|rd_en          |Input|-|1|Read enable|
-|wr_busy        |Output|-|1|Busy write|
-|rd_busy        |Output|-|1|Busy read|
-|rd_data_valid  |Output|-|1|Read data valid|
+__Note:__ All `ddr_` signals are directly connected to physical pins of the FPGA where the DDR SDRAM is located.
 
 ## Usage
 
