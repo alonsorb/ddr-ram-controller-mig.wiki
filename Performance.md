@@ -34,3 +34,7 @@ Read and write operations are requested alternately. Note that this operating mo
 
 * Latency is ~ 1 [cycle] for write operations and ~ 51.5 [cycles] for write operations
 * Throughput is ~ 4.2980 [cycles/request] considering 1906 read requests and 1906 write requests achieved in 16384 [cycles]
+
+## Effort Test
+
+Previous results can be replicated with the next [files](../tree/master/tests-Genesys-2)

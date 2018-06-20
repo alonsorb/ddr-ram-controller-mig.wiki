@@ -53,3 +53,7 @@
 <p align="center">
 <img src="./images/MIG-Nexys-Video-14.png">
 </p>
+
+<p align="center">
+<img src="./images/MIG-Nexys-Video-15.png">
+</p>
