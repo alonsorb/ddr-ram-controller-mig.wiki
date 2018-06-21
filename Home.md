@@ -16,11 +16,11 @@ An easy to use AXI protocol implementation is already provided by Xilinx's MIG. 
 #### User Interface Signals
 
 <p align="center">
-<img src="./images/diagram-user.svg">
+<img src="images/diagram-user.svg">
 </p>
 
 #### DDR SDRAM Physical Signals
 
 <p align="center">
-<img src="./images/diagram-ram.svg">
+<img src="images/diagram-ram.svg">
 </p>
