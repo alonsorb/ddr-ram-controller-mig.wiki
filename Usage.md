@@ -14,9 +14,9 @@ Ports can be separated into two groups, user interface ports and physical ports.
 |:---------:|:-------:|:---:|:----:|:---------:|
 |ui_clk         |Output|-|1|User interface clock|
 |ui_clk_sync_rst|Output|-|1|User interface reset|
-|wr_addr        |Input|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|26<br>25<br>25|Address to write|
+|wr_addr        |Input|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|25<br>26<br>26|Address to write|
 |wr_data        |Input|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|256<br>128<br>128|Data to write|
-|rd_addr        |Input|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|26<br>25<br>25|Address to read|
+|rd_addr        |Input|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|25<br>26<br>26|Address to read|
 |rd_data        |Output|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|256<br>128<br>128|Read data|
 |wr_en          |Input|-|1|Write enable|
 |rd_en          |Input|-|1|Read enable|
@@ -28,7 +28,7 @@ Ports can be separated into two groups, user interface ports and physical ports.
 
 |Port Name|Direction|Board|Width|Description|
 |:---------:|:-------:|:-----:|:----:|:---------:|
-|clk|Input|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|NC<br>1<br>1|Single ended clock|
+|clk|Input|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|NC<br>1<br>1|Buffered system clock|
 |clk_ref|Input|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|NC<br>1<br>1|Reference clock (200 [MHz])|
 |clk_p|Input|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|1<br>NC<br>NC|Positive differential clock|
 |clk_n|Input|"Genesys 2"<br>"Nexys Video"<br>"Nexys DDR"|1<br>NC<br>NC|Negative differential clock|
