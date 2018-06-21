@@ -16,11 +16,12 @@ An easy to use AXI protocol implementation is already provided by Xilinx's MIG. 
 #### User Interface Signals
 
 <p align="center">
-<img src="images/diagram-user.svg">
+<img src="https://github.com/alonsorb/ddr-ram-controller-mig/blob/master/img/diagram-user.svg">
 </p>
 
 #### DDR SDRAM Physical Signals
 
 <p align="center">
-<img src="images/diagram-ram.svg">
+./images/MIG-Genesys-2-7.png
+<img src="https://github.com/alonsorb/ddr-ram-controller-mig/blob/master/img/diagram-ram.svg">
 </p>
